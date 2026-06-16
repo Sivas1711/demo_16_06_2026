@@ -8,3 +8,6 @@ This code line 7 is for version 4
 This code line 8 is for version 4
 we have successfully pushed the code
 from local repository to remote repository.
+*******************************************
+Now downloading from remote repository to local repository 
+this process is called pull.
